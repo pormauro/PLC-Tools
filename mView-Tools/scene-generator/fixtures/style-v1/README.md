@@ -46,4 +46,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par T/U, lámpara M60 OFF:** rojo → naranja de paleta, según el operador. Sólo cambian los bytes 100–101 del cuerpo del objeto 4, de `00 F8` a `C0 FC`. Dirección, condiciones `0/1`, estado ON y resto del grupo quedan intactos. El export local `texto_U.sca` se publicó como `lampara_U.sca`; no hay VXF U verificado.
 
+**Par U/V, lámpara M60 ON:** color previo → azul de paleta, según el operador. Sólo cambian los bytes 246–247 del cuerpo de la lámpara, de `CC 34` a `10 00`. OFF naranja y condiciones `0/1` intactos. El export local `texto_V.sca` se publicó como `lampara_V.sca`; no hay VXF V verificado.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
