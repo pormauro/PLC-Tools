@@ -34,4 +34,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par M/O, dígitos del display D30:** decimal con 32 bits con signo en ambos. `Integer` 4 → 10. Sólo cambia el display: máscara `####` → `##########` (12 bytes UTF-16LE adicionales) y valor `04` → `0A` en el campo correspondiente (offset 122 en M y 134 en O). Rectángulo y dirección intactos; el objeto coincide con el VXF O. El archivo local `texto_Ñ.sca` se publicó como `texto_O.sca` sin cambiar bytes.
 
-Pendientes: fondo con RGB asimétrico, si el selector lo permite; estilo del display; propiedades de entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par O/P, entrada D34:** `[16Bit] Signed` → `[32Bit] Signed`. Los bytes 226, 242, 260 y 274 pasan de `03` a `05`. Sólo cambia la entrada: ambas direcciones D34, límites 10–3000 y máscara quedan iguales. Coincide con el VXF P. El export local `texto_O.sca` de esta variante se publicó como `texto_P.sca`; la muestra O ya publicada se conserva.
+
+Pendientes: fondo con RGB asimétrico, si el selector lo permite; estilo del display; límites y estilo de entrada; pulsador, indicador, navegación, rectángulo y disponibilidad de progreso. No se incluye decodificador.

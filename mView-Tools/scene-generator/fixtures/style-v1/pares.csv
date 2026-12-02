@@ -12,3 +12,4 @@ SF02,MUESTRA,,Color de fondo de escena,blanco,azul de paleta (operador),texto_K.
 ND01,MUESTRA,1,Data Format D30,[16Bit] Signed,[32Bit] Signed,texto_L.sca,,texto_M.sca
 ND02,MUESTRA,1,Display Format D30,decimal,hexadecimal,texto_M.sca,,texto_N.sca
 ND03,MUESTRA,1,Digitos enteros D30 decimal,4,10,texto_M.sca,,texto_O.sca
+NE01,MUESTRA,2,Data Format D34,[16Bit] Signed,[32Bit] Signed,texto_O.sca,,texto_P.sca
