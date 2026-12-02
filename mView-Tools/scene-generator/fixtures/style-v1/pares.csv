@@ -14,3 +14,4 @@ ND02,MUESTRA,1,Display Format D30,decimal,hexadecimal,texto_M.sca,,texto_N.sca
 ND03,MUESTRA,1,Digitos enteros D30 decimal,4,10,texto_M.sca,,texto_O.sca
 NE01,MUESTRA,2,Data Format D34,[16Bit] Signed,[32Bit] Signed,texto_O.sca,,texto_P.sca
 NE02,MUESTRA,2,Limite Max D34,3000,2000000000,texto_P.sca,,texto_Q.sca
+SW01,MUESTRA,3,Modo pulsador M102,Set ON,Retention,texto_Q.sca,,pulso_R.sca
