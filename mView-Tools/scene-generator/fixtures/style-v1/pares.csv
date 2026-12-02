@@ -22,3 +22,4 @@ LI02,MUESTRA,4,Color ON M60,color previo,azul de paleta (operador),lampara_U.sca
 LI03,MUESTRA,4,Patron ON M60,pleno,rayado horizontal,lampara_V.sca,,lampara_W.sca
 NV01,MUESTRA,5,Color posicion 0 del boton de escena,color previo,rojo (operador),lampara_W.sca,,nav_X.sca
 NV02,MUESTRA,5,Estilo Bevel del boton de escena,3D_Circle-Mean,3D_Circle-Tiny,nav_X.sca,,nav_Y.sca
+NV03,MUESTRA,5,Color de relleno pleno posicion 0,celeste,verde,nav_Z.sca,,nav_AA.sca

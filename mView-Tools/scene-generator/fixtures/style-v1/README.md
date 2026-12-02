@@ -56,4 +56,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Captura Z, relleno de DESTINO:** en la posición 0 el operador cambió el patrón de transparente a pleno y el color a celeste. Sólo cambia el objeto 5: bytes 84–85 `FF FF` → `7F 9E` y byte 88 `00` → `01`. Se conservan el rectángulo y el destino `2`. Se publica como referencia compuesta para preparar pares aislados; no se cuenta como par de una sola propiedad en `pares.csv`.
 
+**Par Z/AA, color de relleno de DESTINO:** con patrón pleno, celeste → verde. Sólo cambian los bytes 84–85 del objeto 5, `7F 9E` → `CC 34`. El patrón, rectángulo y destino quedan iguales. No hay VXF AA verificado.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
