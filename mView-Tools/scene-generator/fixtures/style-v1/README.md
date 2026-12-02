@@ -22,4 +22,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par H/I, relleno de etiqueta:** `Label → Bevel → Select Brush → Pattern`, transparente → pleno. Sólo cambia el byte 48 del body de la etiqueta, de `00` a `01`; no se cambió el color. El objeto de I coincide con el VXF guardado después de exportar.
 
+**Par I/J, color de relleno de etiqueta:** pleno con color previo → verde, según el operador. Sólo cambian los bytes 44–45 del body de la etiqueta, `18 C6` → `E0 07`. La metadata de las dos escenas no cambia; J no es una muestra de fondo de escena. El objeto J coincide con el VXF guardado después de exportar.
+
 Pendientes: fondo de escena; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
