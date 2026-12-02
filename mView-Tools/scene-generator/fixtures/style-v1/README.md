@@ -36,4 +36,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par O/P, entrada D34:** `[16Bit] Signed` → `[32Bit] Signed`. Los bytes 226, 242, 260 y 274 pasan de `03` a `05`. Sólo cambia la entrada: ambas direcciones D34, límites 10–3000 y máscara quedan iguales. Coincide con el VXF P. El export local `texto_O.sca` de esta variante se publicó como `texto_P.sca`; la muestra O ya publicada se conserva.
 
-Pendientes: fondo con RGB asimétrico, si el selector lo permite; estilo del display; límites y estilo de entrada; pulsador, indicador, navegación, rectángulo y disponibilidad de progreso. No se incluye decodificador.
+**Par P/Q, límite de entrada D34:** sólo cambia Max de `3000` a `2000000000` (QString a partir del offset 246 del cuerpo). Min sigue en `10`. El objeto coincide con el VXF Q. El export local `texto_P.sca` de esta variante se publicó como `texto_Q.sca`; P se conserva.
+
+Pendientes: fondo con RGB asimétrico, si el selector lo permite; estilos de display y entrada; pulsador, indicador, navegación, rectángulo y disponibilidad de progreso. No se incluye decodificador.
