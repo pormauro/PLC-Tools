@@ -16,4 +16,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par E/F, tercera muestra de tamaño:** Tahoma 14 → 20 (19 no disponible en el selector del operador). Cambia sólo el mismo byte 102, `0E` → `14` hexadecimal, con coincidencia del objeto en el VXF F. El color y todo lo demás se conserva.
 
-Pendientes: fondo de escena, negrita, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par F/G, negrita:** Tahoma 20 regular → negrita, con cian. Sólo cambia el byte 107 del body de la etiqueta, de `00` a `01`. El objeto exportado en G coincide con el VXF guardado después de exportar.
+
+Pendientes: fondo de escena, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.

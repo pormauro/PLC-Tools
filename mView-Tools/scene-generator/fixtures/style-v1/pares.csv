@@ -3,3 +3,4 @@ TC01,MUESTRA,0,Color del texto,negro,magenta (paleta RGB no registrado),texto_A.
 TC02,MUESTRA,0,Color del texto,negro,cian (seleccion indicada al operador sin captura),texto_A.sca,texto_A_repetido.sca,texto_D.sca
 TF01,MUESTRA,0,Tamano Tahoma,9,14,texto_D.sca,,texto_E.sca
 TF02,MUESTRA,0,Tamano Tahoma,14,20,texto_E.sca,,texto_F.sca
+TN01,MUESTRA,0,Estilo Tahoma 20,regular,negrita,texto_F.sca,,texto_G.sca
