@@ -1,0 +1,8 @@
+escena,indice,tipo,texto_o_direccion,x1,y1,x2,y2
+MUESTRA,0,Texto estatico,MUESTRA,18,16,240,46
+MUESTRA,1,Display numerico,D30,18,66,142,100
+MUESTRA,2,Entrada numerica,D34,170,66,294,100
+MUESTRA,3,Pulsador,M102,18,124,142,166
+MUESTRA,4,Indicador BIT,M60,170,124,294,166
+MUESTRA,5,Boton de escena,DESTINO,18,192,142,234
+DESTINO,0,Texto estatico,DESTINO,18,16,240,46

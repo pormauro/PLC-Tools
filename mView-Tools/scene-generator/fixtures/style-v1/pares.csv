@@ -1,0 +1,2 @@
+par,escena,indice,propiedad,valor_a,valor_variante,archivo_a,archivo_repetido,archivo_variante
+TC01,MUESTRA,0,Color del texto,negro,magenta (paleta RGB no registrado),texto_A.sca,texto_A_repetido.sca,texto_C.sca
