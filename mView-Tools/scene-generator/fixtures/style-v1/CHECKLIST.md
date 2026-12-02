@@ -22,7 +22,8 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [x] `lampara_U.sca`: color OFF de M60 a naranja. Condiciones `0/1` y estado ON intactos. VXF U no capturado.
 - [x] `lampara_V.sca`: color ON de M60 a azul de paleta. Condiciones `0/1` y OFF intactos. VXF V no capturado.
 - [x] `lampara_W.sca`: patrón ON de M60, pleno → rayado horizontal; colores y condiciones `0/1` intactos. VXF W no capturado.
-- [ ] Botón **DESTINO**: variantes separadas de estilo, color de texto y relleno; mantener el destino.
+- [x] `nav_X.sca`: color rojo en posición 0 de **DESTINO**, según el operador; destino conservado. mView también agregó metadata al objeto.
+- [ ] Botón **DESTINO**: captura de estilo y captura de relleno por separado; mantener el destino.
 - [ ] Display D30: variantes separadas de color de texto, fuente/tamaño y relleno.
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
 - [ ] Rectángulo/Bevel: crear una referencia propia, luego variar por separado relleno, borde/color del borde y plano/relieve; esquinas sólo si existe la propiedad.

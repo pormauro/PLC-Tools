@@ -50,4 +50,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par V/W, patrón ON de M60:** pleno → rayado horizontal, según el operador. Sólo cambia el byte 250 del cuerpo del objeto 4, de `01` a `02`. Se conservan los colores, dirección y condiciones. El export local `texto_W.sca` se publicó como `lampara_W.sca`; no hay VXF W verificado.
 
+**Par W/X, botón de navegación:** el operador eligió rojo en posición 0. Sólo cambia el objeto 5, que pasa de 304 a 356 bytes: hay dos sustituciones y una inserción de 52 bytes. Se conservan ambos textos, el rectángulo y el destino `2`. No se atribuye toda la diferencia al campo de color. El export local `texto_X.sca` se publicó como `nav_X.sca`; no hay VXF X verificado.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
