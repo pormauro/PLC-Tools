@@ -30,4 +30,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par L/M, display D30:** `[16Bit] Signed` → `[32Bit] Signed`. Sólo el objeto 1 cambia; los bytes 134, 150 y 160 del body pasan de `03` a `05`. Conserva `D30`, el rectángulo y la máscara de cuatro dígitos `####`. Coincide con el VXF guardado.
 
+**Par M/N, formato del display D30:** decimal → hexadecimal, según el operador. Sólo cambia el byte 130 del body (`00` → `02`). El tipo de 32 bits con signo, `D30`, la máscara `####` y los demás objetos se conservan. No hay VXF N verificado: el último guardado que se pudo leer aún era M.
+
 Pendientes: fondo con RGB asimétrico, si el selector lo permite; máscara y estilo del display; propiedades de entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.

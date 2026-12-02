@@ -10,3 +10,4 @@ TB02,MUESTRA,0,Color de relleno pleno,color previo,verde (operador),texto_I.sca,
 SF01,MUESTRA,,Color de fondo de escena,color previo,blanco (operador),texto_J.sca,,texto_K.sca
 SF02,MUESTRA,,Color de fondo de escena,blanco,azul de paleta (operador),texto_K.sca,,texto_L.sca
 ND01,MUESTRA,1,Data Format D30,[16Bit] Signed,[32Bit] Signed,texto_L.sca,,texto_M.sca
+ND02,MUESTRA,1,Display Format D30,decimal,hexadecimal,texto_M.sca,,texto_N.sca
