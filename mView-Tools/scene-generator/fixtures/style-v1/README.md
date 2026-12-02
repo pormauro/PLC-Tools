@@ -24,4 +24,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par I/J, color de relleno de etiqueta:** pleno con color previo → verde, según el operador. Sólo cambian los bytes 44–45 del body de la etiqueta, `18 C6` → `E0 07`. La metadata de las dos escenas no cambia; J no es una muestra de fondo de escena. El objeto J coincide con el VXF guardado después de exportar.
 
-Pendientes: fondo de escena; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par J/K, fondo de escena:** fondo previo → blanco, según el operador. En los bytes 22–23 de la metadata de `MUESTRA` se lee `F3 FF` → `FF FF`; sólo cambia el byte 22. Los siete objetos y la metadata de `DESTINO` están intactos. La metadata de K coincide con la del VXF guardado.
+
+Pendientes: fondo de escena con colores RGB de prueba; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.

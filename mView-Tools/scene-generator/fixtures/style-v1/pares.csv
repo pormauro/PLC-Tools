@@ -7,3 +7,4 @@ TN01,MUESTRA,0,Estilo Tahoma 20,regular,negrita,texto_F.sca,,texto_G.sca
 TA01,MUESTRA,0,Alineacion,"Top, Center","Top, Left",texto_G.sca,,texto_H.sca
 TB01,MUESTRA,0,Patron de relleno,transparente,pleno,texto_H.sca,,texto_I.sca
 TB02,MUESTRA,0,Color de relleno pleno,color previo,verde (operador),texto_I.sca,,texto_J.sca
+SF01,MUESTRA,,Color de fondo de escena,color previo,blanco (operador),texto_J.sca,,texto_K.sca
