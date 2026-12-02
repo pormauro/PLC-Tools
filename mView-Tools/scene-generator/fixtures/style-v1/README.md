@@ -64,4 +64,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Captura AD, límites de Progress Bar:** frente a AC sólo cambia el objeto 6. El operador fijó `Max=100` y `Min=0`; las cadenas exportadas son `D30`, `100`, `0` y el cuerpo pasa de 100 a 108 bytes. Se conservan el tipo, el rectángulo, los otros objetos y la metadata de ambas escenas. Es una captura de dos propiedades, no un par aislado; no hay VXF AD coincidente. No acredita máximo dinámico ni comportamiento con objetivo cero.
 
+**Captura AE, Fill Rectangle:** frente a AD, sólo se agrega el objeto 1 de `DESTINO`, tipo `(3, 0)`, cuerpo de 56 bytes y sin dirección de dispositivo. La captura de mView muestra borde y relleno negros, `Pen Style` 11 y `X=104, Y=72, W=264, H=72`; rectángulo serializado `(104, 72, 367, 143)`. Los nueve objetos previos y la metadata de ambas escenas permanecen intactos. Es una referencia de objeto nuevo, sin VXF AE coincidente.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.

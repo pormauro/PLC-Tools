@@ -6,5 +6,6 @@ MUESTRA,3,Pulsador,M102,18,124,142,166
 MUESTRA,4,Indicador BIT,M60,170,124,294,166
 MUESTRA,5,Boton de escena,DESTINO,18,192,142,234
 DESTINO,0,Texto estatico,DESTINO,18,16,240,46
-MUESTRA,6,Progress Bar (nav_AB.sca a nav_AD.sca),D30,192,208,471,231
-MUESTRA,7,Fill Round Rectangle (nav_AC.sca y nav_AD.sca),,320,24,461,172
+MUESTRA,6,Progress Bar (nav_AB.sca a nav_AE.sca),D30,192,208,471,231
+MUESTRA,7,Fill Round Rectangle (nav_AC.sca a nav_AE.sca),,320,24,461,172
+DESTINO,1,Fill Rectangle (solo nav_AE.sca),,104,72,367,143

@@ -29,6 +29,7 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [ ] Display D30: variantes separadas de color de texto, fuente/tamaño y relleno.
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
 - [x] `nav_AC.sca`: referencia nativa de **Fill Round Rectangle**, relleno y borde negros, `Pen Style` 11.
+- [x] `nav_AE.sca`: referencia nativa de **Fill Rectangle** en `DESTINO`, relleno y borde negros, `Pen Style` 11.
 - [ ] Rectángulo: variantes aisladas de relleno y borde. Radio de esquina o plano/relieve sólo si el objeto ofrece esos controles.
 - [ ] Fondo de escena: colores asimétricos si el selector admite RGB; registrar el valor exacto.
 - [x] `nav_AB.sca`: **Progress Bar** nativa, horizontal, lectura D30 (`[16Bit] Signed`). `Max` y `Min` vacíos en la captura.
