@@ -30,4 +30,5 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
 - [ ] Rectángulo/Bevel: crear una referencia propia, luego variar por separado relleno, borde/color del borde y plano/relieve; esquinas sólo si existe la propiedad.
 - [ ] Fondo de escena: colores asimétricos si el selector admite RGB; registrar el valor exacto.
-- [ ] Progreso: comprobar si el editor ofrece barra/expresión D30/D32 sin registro nuevo. Registrar disponibilidad; no implementar.
+- [x] `nav_AB.sca`: **Progress Bar** nativa, horizontal, lectura D30 (`[16Bit] Signed`). `Max` y `Min` vacíos en la captura.
+- [ ] Progreso: no se verificó que `Max` acepte D32 ni el comportamiento si el objetivo es cero; no implementar todavía.

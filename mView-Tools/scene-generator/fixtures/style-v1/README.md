@@ -58,4 +58,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par Z/AA, color de relleno de DESTINO:** con patrón pleno, celeste → verde. Sólo cambian los bytes 84–85 del objeto 5, `7F 9E` → `CC 34`. El patrón, rectángulo y destino quedan iguales. No hay VXF AA verificado.
 
+**Captura AB, Progress Bar:** se agregó únicamente el objeto 6 a `MUESTRA`, tipo `(6, 1)`, cuerpo de 100 bytes. La captura del editor muestra orientación horizontal, lectura `D30`, `[16Bit] Signed`, `Max` y `Min` vacíos. Los siete objetos anteriores y la metadata de ambas escenas coinciden con `nav_AA.sca`. Es una referencia de objeto nuevo, no una variante de relleno ni un par de cambio de propiedad. No hay VXF AB coincidente ni prueba de D32 como máximo o del caso cero.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
