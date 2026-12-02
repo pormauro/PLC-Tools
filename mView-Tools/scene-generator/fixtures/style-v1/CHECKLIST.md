@@ -32,4 +32,5 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [ ] Rectángulo: variantes aisladas de relleno y borde. Radio de esquina o plano/relieve sólo si el objeto ofrece esos controles.
 - [ ] Fondo de escena: colores asimétricos si el selector admite RGB; registrar el valor exacto.
 - [x] `nav_AB.sca`: **Progress Bar** nativa, horizontal, lectura D30 (`[16Bit] Signed`). `Max` y `Min` vacíos en la captura.
+- [x] `nav_AD.sca`: límites constantes `Min=0` y `Max=100`. Captura compuesta: se cambiaron los dos campos.
 - [ ] Progreso: no se verificó que `Max` acepte D32 ni el comportamiento si el objetivo es cero; no implementar todavía.
