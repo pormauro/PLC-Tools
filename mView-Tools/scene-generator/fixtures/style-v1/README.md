@@ -10,4 +10,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 - [`objetos.csv`](objetos.csv): mapa por escena e índice (base cero); rectángulos en píxeles.
 - [`SHA256SUMS`](SHA256SUMS): hashes de los archivos de muestra.
 
-Pendientes: un tercer color exportado correctamente; fondo de escena; estilo, fuente, negrita, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Tercera muestra D:** exportada tras seleccionar cian según la instrucción al operador; sin captura del selector ni RGB numérico. El mismo objeto difiere de A en esos dos bytes y se encuentra intacto en `STYLE_SYNTHETIC_D.vxf`. El resto de los objetos y la metadata no cambian. Bytes del body en offsets 108–109 (base cero): A `00 00`, C `1F F8`, D `FF 07`. Los valores son compatibles con un color RGB565 little-endian para estas tres observaciones; no prueban la codificación de otros widgets.
+
+Pendientes: fondo de escena; estilo, fuente, negrita, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
