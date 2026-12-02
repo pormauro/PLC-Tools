@@ -20,4 +20,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par G/H, alineación:** `Top, Center` → `Top, Left`. Sólo cambia el byte 112 del body de la etiqueta, de `01` a `00`. El objeto de H coincide con el VXF guardado.
 
-Pendientes: fondo de escena y del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par H/I, relleno de etiqueta:** `Label → Bevel → Select Brush → Pattern`, transparente → pleno. Sólo cambia el byte 48 del body de la etiqueta, de `00` a `01`; no se cambió el color. El objeto de I coincide con el VXF guardado después de exportar.
+
+Pendientes: fondo de escena; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
