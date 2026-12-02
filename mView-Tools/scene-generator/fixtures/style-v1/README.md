@@ -52,4 +52,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par W/X, botón de navegación:** el operador eligió rojo en posición 0. Sólo cambia el objeto 5, que pasa de 304 a 356 bytes: hay dos sustituciones y una inserción de 52 bytes. Se conservan ambos textos, el rectángulo y el destino `2`. No se atribuye toda la diferencia al campo de color. El export local `texto_X.sca` se publicó como `nav_X.sca`; no hay VXF X verificado.
 
+**Par X/Y, estilo del botón:** `3D_Circle-Mean` → `3D_Circle-Tiny`, cotejado con la captura del selector y el reporte del operador. Sólo cambia el byte 24 del cuerpo del objeto 5, de `01` a `00`. El rectángulo y el destino `2` permanecen intactos. El export local `texto_Y.sca` se publicó como `nav_Y.sca`; no hay VXF Y verificado.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
