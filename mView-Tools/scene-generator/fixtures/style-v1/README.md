@@ -14,4 +14,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par D/E, tamaño del texto estático:** Tahoma 9 → 14 con color cian. En el objeto 0 de `MUESTRA` cambia sólo el byte 102 del body, `09` → `0E`. La geometría, texto, color, metadatos y otros objetos se conservan; el objeto de E coincide con el del VXF guardado. No se adjuntó captura de propiedades para E.
 
-Pendientes: fondo de escena; tercera muestra de tamaño y variantes de estilo, negrita, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par E/F, tercera muestra de tamaño:** Tahoma 14 → 20 (19 no disponible en el selector del operador). Cambia sólo el mismo byte 102, `0E` → `14` hexadecimal, con coincidencia del objeto en el VXF F. El color y todo lo demás se conserva.
+
+Pendientes: fondo de escena, negrita, alineación y fondo del texto; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.

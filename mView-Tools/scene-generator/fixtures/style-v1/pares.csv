@@ -2,3 +2,4 @@ par,escena,indice,propiedad,valor_a,valor_variante,archivo_a,archivo_repetido,ar
 TC01,MUESTRA,0,Color del texto,negro,magenta (paleta RGB no registrado),texto_A.sca,texto_A_repetido.sca,texto_C.sca
 TC02,MUESTRA,0,Color del texto,negro,cian (seleccion indicada al operador sin captura),texto_A.sca,texto_A_repetido.sca,texto_D.sca
 TF01,MUESTRA,0,Tamano Tahoma,9,14,texto_D.sca,,texto_E.sca
+TF02,MUESTRA,0,Tamano Tahoma,14,20,texto_E.sca,,texto_F.sca
