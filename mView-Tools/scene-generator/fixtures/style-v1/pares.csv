@@ -19,3 +19,4 @@ SW02,MUESTRA,3,Modo pulsador M102,Retention,Alternating,pulso_R.sca,,pulso_S.sca
 SW03,MUESTRA,3,Confirm en Retention,valor anterior sin confirmar,Press.action,pulso_R.sca,,pulso_T.sca
 LI01,MUESTRA,4,Color OFF M60,rojo,naranja de paleta (operador),pulso_T.sca,,lampara_U.sca
 LI02,MUESTRA,4,Color ON M60,color previo,azul de paleta (operador),lampara_U.sca,,lampara_V.sca
+LI03,MUESTRA,4,Patron ON M60,pleno,rayado horizontal,lampara_V.sca,,lampara_W.sca
