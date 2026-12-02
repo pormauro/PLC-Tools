@@ -14,7 +14,7 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 
 - [x] `pulso_R.sca`: **Set ON → Retention**; export reintentado y verificado contra el VXF. El valor visible de **Confirm** queda por registrar.
 - [x] `pulso_S.sca`: **Retention → Alternating**; coincide todo salvo el byte de modo. VXF S no capturado.
-- [ ] `pulso_T.sca`: partiendo de **Retention**, cambiar sólo **Confirm** entre `Wait 2Sec` y `Press.action`; si la referencia R no tiene uno de esos valores, guardar primero una referencia separada.
+- [x] `pulso_T.sca`: **Retention**, cambio aislado de **Confirm** a `Press.action`. Falta confirmar el nombre que mostraba el selector en R y obtener un VXF T.
 - [ ] Pulsador: color o estilo de cada estado en exportaciones separadas; capturar una foto del selector por variante.
 
 ## Después
