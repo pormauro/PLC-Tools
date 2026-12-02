@@ -24,7 +24,7 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [x] `lampara_W.sca`: patrón ON de M60, pleno → rayado horizontal; colores y condiciones `0/1` intactos. VXF W no capturado.
 - [x] `nav_X.sca`: color rojo en posición 0 de **DESTINO**, según el operador; destino conservado. mView también agregó metadata al objeto.
 - [x] `nav_Y.sca`: estilo de **DESTINO**, `3D_Circle-Mean` → `3D_Circle-Tiny`; destino conservado.
-- [ ] Botón **DESTINO**: captura de relleno; mantener el destino.
+- [ ] Botón **DESTINO**: `nav_Z.sca` captura dos cambios (transparente → pleno y color anterior → celeste). Para aislar el color, mantener pleno y cambiar sólo el color en `nav_AA.sca`. Para aislar el patrón, partiendo de Z volver a transparente sin cambiar celeste y exportar `nav_AB.sca`.
 - [ ] Display D30: variantes separadas de color de texto, fuente/tamaño y relleno.
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
 - [ ] Rectángulo/Bevel: crear una referencia propia, luego variar por separado relleno, borde/color del borde y plano/relieve; esquinas sólo si existe la propiedad.

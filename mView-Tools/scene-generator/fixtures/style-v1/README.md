@@ -54,4 +54,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par X/Y, estilo del botón:** `3D_Circle-Mean` → `3D_Circle-Tiny`, cotejado con la captura del selector y el reporte del operador. Sólo cambia el byte 24 del cuerpo del objeto 5, de `01` a `00`. El rectángulo y el destino `2` permanecen intactos. El export local `texto_Y.sca` se publicó como `nav_Y.sca`; no hay VXF Y verificado.
 
+**Captura Z, relleno de DESTINO:** en la posición 0 el operador cambió el patrón de transparente a pleno y el color a celeste. Sólo cambia el objeto 5: bytes 84–85 `FF FF` → `7F 9E` y byte 88 `00` → `01`. Se conservan el rectángulo y el destino `2`. Se publica como referencia compuesta para preparar pares aislados; no se cuenta como par de una sola propiedad en `pares.csv`.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
