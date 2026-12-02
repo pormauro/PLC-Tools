@@ -28,4 +28,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par K/L, fondo de escena:** blanco → azul de paleta, según el operador. Sólo cambian los bytes 22–23 de la metadata de `MUESTRA`: `FF FF` → `1F 00`, compatible con azul puro RGB565 little-endian. Los siete objetos y `DESTINO` están intactos. La metadata de L coincide con el VXF guardado.
 
-Pendientes: fondo con RGB asimétrico, si el selector lo permite; propiedades de display, entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par L/M, display D30:** `[16Bit] Signed` → `[32Bit] Signed`. Sólo el objeto 1 cambia; los bytes 134, 150 y 160 del body pasan de `03` a `05`. Conserva `D30`, el rectángulo y la máscara de cuatro dígitos `####`. Coincide con el VXF guardado.
+
+Pendientes: fondo con RGB asimétrico, si el selector lo permite; máscara y estilo del display; propiedades de entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
