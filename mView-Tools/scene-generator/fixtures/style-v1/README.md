@@ -60,4 +60,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Captura AB, Progress Bar:** se agregó únicamente el objeto 6 a `MUESTRA`, tipo `(6, 1)`, cuerpo de 100 bytes. La captura del editor muestra orientación horizontal, lectura `D30`, `[16Bit] Signed`, `Max` y `Min` vacíos. Los siete objetos anteriores y la metadata de ambas escenas coinciden con `nav_AA.sca`. Es una referencia de objeto nuevo, no una variante de relleno ni un par de cambio de propiedad. No hay VXF AB coincidente ni prueba de D32 como máximo o del caso cero.
 
+**Captura AC, Fill Round Rectangle:** agrega únicamente el objeto 7 a `MUESTRA`, tipo `(4, 0)`, cuerpo de 56 bytes, sin dirección de dispositivo. La captura de mView muestra borde y relleno negros, `Pen Style` 11 y posición `X=320, Y=24, W=142, H=149`; el rectángulo serializado es `(320, 24, 461, 172)`. Los ocho objetos previos y la metadata de ambas escenas coinciden con AB. Es una referencia de objeto nuevo, sin VXF AC coincidente.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.

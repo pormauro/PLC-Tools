@@ -28,7 +28,8 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 - [ ] Botón **DESTINO**: patrón de relleno aislado, con el mismo color en ambos estados de la comparación.
 - [ ] Display D30: variantes separadas de color de texto, fuente/tamaño y relleno.
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
-- [ ] Rectángulo/Bevel: crear una referencia propia, luego variar por separado relleno, borde/color del borde y plano/relieve; esquinas sólo si existe la propiedad.
+- [x] `nav_AC.sca`: referencia nativa de **Fill Round Rectangle**, relleno y borde negros, `Pen Style` 11.
+- [ ] Rectángulo: variantes aisladas de relleno y borde. Radio de esquina o plano/relieve sólo si el objeto ofrece esos controles.
 - [ ] Fondo de escena: colores asimétricos si el selector admite RGB; registrar el valor exacto.
 - [x] `nav_AB.sca`: **Progress Bar** nativa, horizontal, lectura D30 (`[16Bit] Signed`). `Max` y `Min` vacíos en la captura.
 - [ ] Progreso: no se verificó que `Max` acepte D32 ni el comportamiento si el objetivo es cero; no implementar todavía.
