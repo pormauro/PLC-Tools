@@ -40,4 +40,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par Q/R, modo del pulsador M102:** `Set ON` → `Retention`, según el operador. Sólo cambia el byte 0 del cuerpo del objeto 3, de `00` a `03`; el texto, dirección, geometría y demás bytes no cambian. Coincide con el VXF guardado. El export local `texto_Q.sca` se publicó como `pulso_R.sca`; Q se conserva.
 
+**Par R/S, modo del pulsador M102:** `Retention` → `Alternating`. Sólo cambia el mismo byte 0, de `03` a `02`. Dirección y demás bytes se conservan. Se publicó el export local `texto_S.sca` como `pulso_S.sca`. El último VXF guardado que se pudo leer todavía era R.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.
