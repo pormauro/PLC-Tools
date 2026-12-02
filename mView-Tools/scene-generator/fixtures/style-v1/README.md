@@ -32,4 +32,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par M/N, formato del display D30:** decimal → hexadecimal, según el operador. Sólo cambia el byte 130 del body (`00` → `02`). El tipo de 32 bits con signo, `D30`, la máscara `####` y los demás objetos se conservan. No hay VXF N verificado: el último guardado que se pudo leer aún era M.
 
-Pendientes: fondo con RGB asimétrico, si el selector lo permite; máscara y estilo del display; propiedades de entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
+**Par M/O, dígitos del display D30:** decimal con 32 bits con signo en ambos. `Integer` 4 → 10. Sólo cambia el display: máscara `####` → `##########` (12 bytes UTF-16LE adicionales) y valor `04` → `0A` en el campo correspondiente (offset 122 en M y 134 en O). Rectángulo y dirección intactos; el objeto coincide con el VXF O. El archivo local `texto_Ñ.sca` se publicó como `texto_O.sca` sin cambiar bytes.
+
+Pendientes: fondo con RGB asimétrico, si el selector lo permite; estilo del display; propiedades de entrada, pulsador, indicador, navegación y rectángulo; disponibilidad de progreso. No se incluye decodificador.
