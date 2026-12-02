@@ -44,4 +44,6 @@ El core existente leyó los tres SCA. A y A repetido son idénticos; entre A y C
 
 **Par R/T, confirmación del pulsador M102:** el operador mantuvo `Retention` y seleccionó `Press.action`. Sólo cambian los bytes 64–65 del body: `14 00` → `FF FF`. El nombre del valor anterior en el selector no quedó registrado. Se publicó el export local `texto_T.sca` como `pulso_T.sca`; el último VXF guardado todavía era R.
 
+**Par T/U, lámpara M60 OFF:** rojo → naranja de paleta, según el operador. Sólo cambian los bytes 100–101 del cuerpo del objeto 4, de `00 F8` a `C0 FC`. Dirección, condiciones `0/1`, estado ON y resto del grupo quedan intactos. El export local `texto_U.sca` se publicó como `lampara_U.sca`; no hay VXF U verificado.
+
 Pendientes y pasos de captura: [CHECKLIST.md](CHECKLIST.md). No se incluye decodificador.

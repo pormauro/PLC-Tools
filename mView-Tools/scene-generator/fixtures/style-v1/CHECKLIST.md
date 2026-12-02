@@ -19,7 +19,8 @@ Trabajar sólo en `STYLE_SYNTHETIC.vxf`. En cada paso cambiar una sola propiedad
 
 ## Después
 
-- [ ] Lámpara BIT M60: cambiar por separado el color OFF y el ON; mantener las condiciones `0/1`. Capturar los colores RGB exactos si el selector los permite y una variante de estilo de estado.
+- [x] `lampara_U.sca`: color OFF de M60 a naranja. Condiciones `0/1` y estado ON intactos. VXF U no capturado.
+- [ ] Lámpara M60: color ON y variante de estilo de estado en exportaciones separadas; conservar las condiciones `0/1`. Registrar RGB exacto si el selector lo permite.
 - [ ] Botón **DESTINO**: variantes separadas de estilo, color de texto y relleno; mantener el destino.
 - [ ] Display D30: variantes separadas de color de texto, fuente/tamaño y relleno.
 - [ ] Entrada D34: variantes separadas de formato decimal/hexadecimal, color, fuente y relleno.
