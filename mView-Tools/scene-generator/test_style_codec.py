@@ -114,5 +114,60 @@ class TestStyleCodec(unittest.TestCase):
         with self.assertRaises(SCAError):
             self.codec.numeric_input(self.codec.template("input"),bits=16,maximum=2000000000)
 
+
+    def test_numeric_label_candidate(self):
+        from sca_core import decode_qstring
+        for kind, name, index, font_offset in [
+            ("display", "texto_M", 1, 78),
+            ("display", "texto_O", 1, 90),
+            ("input", "texto_P", 2, 78),
+            ("input", "texto_Q", 2, 78),
+        ]:
+            with self.subTest(kind=kind, name=name):
+                original = self.obj(name,index)
+                before = original.body
+                font, end = decode_qstring(before,font_offset)
+                self.assertEqual(font,"Tahoma")
+                candidate = self.codec.numeric_label_candidate(
+                    original,kind,font_size=20,bold=1,color="#E2EDF5",
+                    align="center",fill_color="#1B2834",fill_pattern=1)
+                self.assertEqual(original.body,before)
+                self.assertEqual(candidate.strings,original.strings)
+                self.assertEqual(candidate.rect,original.rect)
+                mask = {44,45,48,end,end+5,end+6,end+7,end+10}
+                self.assertTrue(all(a==b for i,(a,b) in enumerate(zip(before,candidate.body)) if i not in mask))
+                self.assertEqual(candidate.body[end],20)
+                self.assertEqual(candidate.body[end+5],1)
+                self.assertEqual(int.from_bytes(candidate.body[end+6:end+8],"little"),rgb565("#E2EDF5"))
+                project = self.codec.project(name)
+                project.scenes[0].objects[index] = candidate
+                restored = parse_sca_bytes(project.build())
+                self.same(restored.scenes[0].objects[index],candidate)
+        with self.assertRaises(SCAError):
+            self.codec.numeric_label_candidate(self.codec.template("text"),"display",font_size=20)
+        with self.assertRaises(SCAError):
+            self.codec.numeric_label_candidate(self.codec.template("input"),"input",bits=16)
+
+    def test_native_inventory_for_next_style_pairs(self):
+        # Publish the original decoded bytes as text in Actions. This is an
+        # evidence report, NOT an assertion that an unknown offset is a setter.
+        import json
+        from sca_core import scan_qstrings
+        records = []
+        for name in ("texto_A","texto_M","texto_O","texto_P","texto_Q",
+                     "pulso_T","lampara_V","nav_X","nav_AA",
+                     "nav_AB","nav_AC","nav_AD","nav_AE"):
+            project = self.codec.project(name)
+            for si,scene in enumerate(project.scenes):
+                for oi,obj in enumerate(scene.objects):
+                    records.append({"fixture":name,"scene":si,"index":oi,
+                        "type":[obj.header_a,obj.header_b],
+                        "rect":obj.rect,"meta":scene.meta.hex(),
+                        "strings":scan_qstrings(obj.body),"body":obj.body.hex()})
+        print("\nNATIVE_STYLE_INVENTORY_BEGIN")
+        for record in records:
+            print(json.dumps(record,ensure_ascii=True,separators=(",",":")))
+        print("NATIVE_STYLE_INVENTORY_END")
+
 if __name__=="__main__":
     unittest.main()
