@@ -212,3 +212,46 @@ class StyleCodec:
             put(body, offset, width, 3 if bits == 16 else 5)
         result.body = bytes(body)
         return result
+
+    def numeric_label_candidate(self, obj, kind, **values):
+        """Candidate common Label fields; NOT native numeric-style readback.
+
+        The numeric widget stores the same Tahoma QString / label prefix as
+        static text. Fixed native layouts are checked before writing. Keep this
+        separate from style(), whose setters have isolated native evidence.
+        Apply after display()/numeric_input() and before replacing QStrings.
+        """
+        if kind == "display":
+            shift, functional = self._display_layout(obj)
+            font_offset = 78 + shift
+        elif kind == "input":
+            functional = self._input_layout(obj)
+            font_offset = 78
+        else:
+            raise SCAError("unsupported numeric label family")
+        font, end = decode_qstring(obj.body, font_offset)
+        if font != "Tahoma":
+            raise SCAError("unexpected numeric font anchor")
+        fields = {"font_size": (end, 1), "bold": (end+5, 1),
+                  "color": (end+6, 2), "align": (end+10, 1),
+                  "fill_color": (44, 2), "fill_pattern": (48, 1)}
+        # The same offsets relative to the font terminator are observed in
+        # static labels. Never touch numeric width, mask, limits or address.
+        touched = {i for off, width in fields.values() for i in range(off, off+width)}
+        protected = {i for off, width in functional.values() for i in range(off, off+width)}
+        if touched & protected or max(touched) >= len(obj.body):
+            raise SCAError("numeric label fields overlap protected data")
+        body = bytearray(obj.body)
+        for name, value in values.items():
+            if name not in fields:
+                raise SCAError("unverified numeric label property: " + name)
+            if name.endswith("color") and isinstance(value, str):
+                value = rgb565(value)
+            if name == "align" and isinstance(value, str):
+                value = ALIGN.get(value, -1)
+            if name in ENUMS and value not in ENUMS[name]:
+                raise SCAError("unverified numeric label enum: " + name)
+            put(body, *fields[name], value)
+        result = obj.clone()
+        result.body = bytes(body)
+        return result
