@@ -109,3 +109,50 @@ def progress_max_candidate(codec, rect, *, read="N110", maximum="N112"):
         put(b,off,1,5)
     obj.body=edit_strings(b,[(64,"D30",read),(80,"100",maximum)])
     return obj.set_rect(rect)
+
+
+def internal_input_candidate(codec, addr, rect, *, bits):
+    """Synthetic-only numeric entry; both read and write address are HMI N.
+    DINT32 digit mask/count remains an experimental candidate (as in R1).
+    Never use this helper to create a PLC write address.
+    """
+    check((addr,bits) in (("N100",16),("N102",16),("N110",32),("N112",32)),"internal-only address/width")
+    wide=bits==32
+    obj=codec.numeric_input(codec.template("input"),bits=bits,maximum=2000000000 if wide else 3000)
+    obj=codec.numeric_label_candidate(obj,"input",font_size=9,bold=1,color="#54DAFA",fill_color="#123C4B",fill_pattern=1)
+    shift=12 if wide else 0
+    edits=[(230,"D34",addr),(278+shift,"D34",addr),(264+shift,"10","0")]
+    b=bytearray(obj.body)
+    if wide:
+        check(decode_qstring(b,136)==("MS Sans Serif",168) and b[194]==4,"input digit anchor")
+        put(b,194,1,10)
+        edits.extend([(64,"####","##########"),(122,"####","##########")])
+    obj.body=edit_strings(b,edits)
+    obj.set_rect(rect)
+    check(obj.strings.count(addr)==2 and "D34" not in obj.strings,"internal address read/write")
+    return obj
+
+
+def inspect_word_lamp_candidate(obj):
+    """Structural decode of our inferred schema, not an independent native proof."""
+    check((obj.header_a,obj.header_b)==(0,1),"not a Lamp")
+    b=obj.body
+    addr,end=decode_qstring(b,64)
+    check(b[60]==3 and b[end]==3 and b[end+10]==3,"WORD flags")
+    check(decode_qstring(b,end+4)==("",end+10) and decode_qstring(b,end+14)==("",end+20),"empty limits")
+    count=int.from_bytes(b[end+20:end+24],"little")
+    check(1<=count<=32,"state count")
+    pos=end+24
+    states=[]
+    for _ in range(count):
+        caption,fontpos=decode_qstring(b,pos+44)
+        font,fontend=decode_qstring(b,fontpos)
+        check(font=="Tahoma","font")
+        cond,condend=decode_qstring(b,fontend+50)
+        check(decode_qstring(b,condend+4)==("",condend+10),"first aux")
+        check(decode_qstring(b,condend+14)==("",condend+20),"second aux")
+        states.append((int(cond),caption,int.from_bytes(b[pos:pos+2],"little"),int.from_bytes(b[fontend+6:fontend+8],"little")))
+        pos=condend+20
+    check(pos==len(b),"unparsed bytes after states")
+    check(len({s[0] for s in states})==count,"duplicate state")
+    return addr,states
