@@ -1,0 +1,26 @@
+name: mView style codec native fixtures
+on:
+  push:
+    paths:
+      - "mView-Tools/scene-generator/**"
+      - ".github/workflows/test-mview-style.yml"
+  pull_request:
+    paths:
+      - "mView-Tools/scene-generator/**"
+      - ".github/workflows/test-mview-style.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-fixtures:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mView-Tools/scene-generator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Native SCA fixture regression
+        run: python -m unittest -v test_style_codec

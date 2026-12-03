@@ -1,0 +1,25 @@
+par,escena,indice,propiedad,valor_a,valor_variante,archivo_a,archivo_repetido,archivo_variante
+TC01,MUESTRA,0,Color del texto,negro,magenta (paleta RGB no registrado),texto_A.sca,texto_A_repetido.sca,texto_C.sca
+TC02,MUESTRA,0,Color del texto,negro,cian (seleccion indicada al operador sin captura),texto_A.sca,texto_A_repetido.sca,texto_D.sca
+TF01,MUESTRA,0,Tamano Tahoma,9,14,texto_D.sca,,texto_E.sca
+TF02,MUESTRA,0,Tamano Tahoma,14,20,texto_E.sca,,texto_F.sca
+TN01,MUESTRA,0,Estilo Tahoma 20,regular,negrita,texto_F.sca,,texto_G.sca
+TA01,MUESTRA,0,Alineacion,"Top, Center","Top, Left",texto_G.sca,,texto_H.sca
+TB01,MUESTRA,0,Patron de relleno,transparente,pleno,texto_H.sca,,texto_I.sca
+TB02,MUESTRA,0,Color de relleno pleno,color previo,verde (operador),texto_I.sca,,texto_J.sca
+SF01,MUESTRA,,Color de fondo de escena,color previo,blanco (operador),texto_J.sca,,texto_K.sca
+SF02,MUESTRA,,Color de fondo de escena,blanco,azul de paleta (operador),texto_K.sca,,texto_L.sca
+ND01,MUESTRA,1,Data Format D30,[16Bit] Signed,[32Bit] Signed,texto_L.sca,,texto_M.sca
+ND02,MUESTRA,1,Display Format D30,decimal,hexadecimal,texto_M.sca,,texto_N.sca
+ND03,MUESTRA,1,Digitos enteros D30 decimal,4,10,texto_M.sca,,texto_O.sca
+NE01,MUESTRA,2,Data Format D34,[16Bit] Signed,[32Bit] Signed,texto_O.sca,,texto_P.sca
+NE02,MUESTRA,2,Limite Max D34,3000,2000000000,texto_P.sca,,texto_Q.sca
+SW01,MUESTRA,3,Modo pulsador M102,Set ON,Retention,texto_Q.sca,,pulso_R.sca
+SW02,MUESTRA,3,Modo pulsador M102,Retention,Alternating,pulso_R.sca,,pulso_S.sca
+SW03,MUESTRA,3,Confirm en Retention,valor anterior sin confirmar,Press.action,pulso_R.sca,,pulso_T.sca
+LI01,MUESTRA,4,Color OFF M60,rojo,naranja de paleta (operador),pulso_T.sca,,lampara_U.sca
+LI02,MUESTRA,4,Color ON M60,color previo,azul de paleta (operador),lampara_U.sca,,lampara_V.sca
+LI03,MUESTRA,4,Patron ON M60,pleno,rayado horizontal,lampara_V.sca,,lampara_W.sca
+NV01,MUESTRA,5,Color posicion 0 del boton de escena,color previo,rojo (operador),lampara_W.sca,,nav_X.sca
+NV02,MUESTRA,5,Estilo Bevel del boton de escena,3D_Circle-Mean,3D_Circle-Tiny,nav_X.sca,,nav_Y.sca
+NV03,MUESTRA,5,Color de relleno pleno posicion 0,celeste,verde,nav_Z.sca,,nav_AA.sca
