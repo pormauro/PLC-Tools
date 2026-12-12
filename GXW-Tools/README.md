@@ -55,6 +55,10 @@ El writer no agrega ni borra streams. Conserva el árbol de directorio OLE y el 
 
 Este enfoque reduce el riesgo de depender de offsets físicos del archivo original.
 
+## Line Statements / acotaciones de línea
+
+El formato CSV de exportación de GX Works2 para acotaciones de línea está documentado y verificado mediante un diferencial byte a byte. No confundir con Device Comments ni con la columna `Note`. El soporte binario GXW y el importador/exportador siguen pendientes. Ver [FORMAT_LINE_STATEMENTS.md](FORMAT_LINE_STATEMENTS.md).
+
 ## Labels / Device Comments
 
 En la baseline de la estampadora, los nombres `B1`, `STATE`, `EV1_P1`, etc. están serializados en `COMMENT.qcd` como **Device Comments**. Los verdaderos Global/Local Labels (`Global1.gh`, `*.Labels.lh`) están vacíos. Ver [`FORMAT_LABELS.md`](FORMAT_LABELS.md) para el formato binario, mapeo de dispositivos y pruebas de round-trip.

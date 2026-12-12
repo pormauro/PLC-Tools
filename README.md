@@ -62,6 +62,7 @@ Ver:
 
 - [`GXW-Tools/README.md`](GXW-Tools/README.md)
 - [`GXW-Tools/FORMAT_LABELS.md`](GXW-Tools/FORMAT_LABELS.md)
+- [`GXW-Tools/FORMAT_LINE_STATEMENTS.md`](GXW-Tools/FORMAT_LINE_STATEMENTS.md) — acotaciones de línea Ladder (CSV GX Works2).
 - [`mView-Tools/README.md`](mView-Tools/README.md)
 - [`mView-Tools/vxf-editor/README.md`](mView-Tools/vxf-editor/README.md)
 - [`mView-Tools/vxf-editor/FORMAT_VXF.md`](mView-Tools/vxf-editor/FORMAT_VXF.md)
